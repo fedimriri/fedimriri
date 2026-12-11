@@ -18,11 +18,6 @@ Final-year **Software Engineering** student at TEK-UP University (Tunisia), grad
 - Microsoft Azure Fundamentals (AZ-900)
 - Introduction to Kubernetes (LFS158) — The Linux Foundation
 
-## Currently
-
-- Looking for a **PFE internship (Feb-Jul 2027)** in DevOps, Cloud, SRE, or Platform Engineering
-- Open to **France, Europe, worldwide** — willing to relocate
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/fadi-mriri)
